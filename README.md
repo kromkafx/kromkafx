@@ -61,7 +61,7 @@
 ## 📫 **Kontakt**
 
 - **GitHub**: [@Kromka](https://github.com/Kromka)
-- **Discord**: `@kromeczekazmaslem` *(jeśli chcesz, dodaj swój tag)*
+- **Discord**: `@kromeczekazmaslem`
 
 
 ---
